@@ -1,8 +1,7 @@
 const cookies = document.cookie
   .split("; ")
   .filter(cookie =>
-    cookie.startsWith("session=") ||
-    cookie.startsWith("session.sig=")
+    cookie.startsWith("USER_SESSION=")
   );
 
-alert(cookies.join("\n") || "No matching cookies found");
+alert(cookies.join("\n") || "Accessing USER_SESSION cookie Denied");
