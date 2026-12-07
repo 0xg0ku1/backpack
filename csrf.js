@@ -10,10 +10,10 @@
                 "X-Vendry-Source": "WEB"
             },
             body: JSON.stringify({
-                rfpId: YOUR_TEST_RFP_ID,
-                firstName: "Test",
-                lastName: "User",
-                email: "your-controlled-test@example.com"
+                rfpId: 172034,
+                firstName: "Attacker",
+                lastName: "Peter",
+                email: "gasih72663@mitsibishi.com"
             })
         });
 
